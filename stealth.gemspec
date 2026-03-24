@@ -12,7 +12,7 @@ Gem::Specification.new do |s|
   s.authors = ['Mauricio Gomes', 'Matthew Black']
   s.email = 'mauricio@edge14.com'
 
-  s.add_dependency 'activesupport', '~> 7.0'
+  s.add_dependency 'activesupport', '>= 7', '< 9'
   s.add_dependency 'multi_json', '~> 1.12'
   s.add_dependency 'puma', '~> 6.0'
   s.add_dependency 'redis', '~> 5.0'
